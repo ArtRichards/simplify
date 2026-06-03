@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> This repository is archived and read-only. The `simplify` skill is now maintained
+> as part of the **[Agent Playbook Suite](https://github.com/ArtRichards/agent-playbook-suite)**,
+> under [`plugins/agent-playbook-suite/skills/simplify/`](https://github.com/ArtRichards/agent-playbook-suite/tree/main/plugins/agent-playbook-suite/skills/simplify).
+> Install it via the suite plugin marketplace rather than cloning this repo. The
+> content below is historical and predates the risk-aware agentic-TDD upgrade.
+
 # simplify
 
 A Claude Code skill for post-implementation simplification — TDD Phase 10 (Quality, Docs, Refactor).
